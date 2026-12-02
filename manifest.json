@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "youtube-recently-nndd",
+  "version": "1.0",
+  "description": "Ищите свежие видео по текущему запросу YouTube и находите ролики с небольшим числом просмотров.",
+  "content_scripts": [{
+    "matches": ["https://www.youtube.com/*"],
+    "js": ["search.js", "panel.js"],
+    "css": ["toolbar.css"],
+    "run_at": "document_idle"
+  }]
+}
